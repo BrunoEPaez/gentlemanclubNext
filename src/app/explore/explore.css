@@ -1,0 +1,111 @@
+/* src/app/explore/explore.css */
+
+.explore-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  grid-template-areas: "sidebar main";
+  gap: 50px;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 140px 24px 80px;
+  align-items: start;
+}
+
+/* SIDEBAR LUXURY */
+.filters-sidebar {
+  grid-area: sidebar;
+  position: sticky;
+  top: 100px;
+  padding: 30px 20px;
+  background: white !important;
+  border: 1px solid var(--border-color) !important;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.02) !important;
+}
+
+.sidebar-title {
+  display: block;
+  margin-bottom: 25px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: var(--text-dark);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+
+.filter-group {
+  margin-bottom: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* BOTONES LATERALES DE CATEGORÍA */
+.filter-group-btn {
+  display: block;
+  text-decoration: none;
+  padding: 12px 15px;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  text-align: left;
+  color: #888;
+  transition: all 0.3s ease;
+  background: transparent;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.filter-group-btn:hover {
+  color: var(--color-gold);
+  padding-left: 20px;
+}
+
+.filter-group-btn.active {
+  color: var(--text-dark);
+  font-weight: 700;
+  background: var(--bg-light);
+}
+
+/* EL SELECT DE ORDENAMIENTO */
+.gamer-select-small {
+  background: white !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-dark);
+  padding: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  border-radius: 0;
+  cursor: pointer;
+  width: 100%;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='10' viewBox='0 0 24 24'%3E%3Cpath fill='none' stroke='%231A1A1A' stroke-width='2' d='m6 9 6 6 6-6'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: right 10px center !important;
+}
+
+.gamer-select-small:focus {
+  border-color: var(--color-gold) !important;
+  outline: none;
+}
+
+.main-content {
+  grid-area: main;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .explore-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: "sidebar" "main";
+    padding-top: 100px;
+    gap: 30px;
+  }
+  .filters-sidebar {
+    position: relative;
+    top: 0;
+    padding: 20px;
+  }
+}

@@ -1,0 +1,148 @@
+/* --- RESET DE FONDO GLOBAL --- */
+html, body {
+  background-color: #f8f9fa !important; /* Gris ultra claro premium */
+  margin: 0;
+  padding: 0;
+}
+
+/* --- VARIABLES GENTLEMAN LUXURY --- */
+:root {
+  --bg-main: #f8f9fa;          
+  --bg-card: #ffffff;          
+  --color-gold: #c5a059;       /* Dorado elegante */
+  --text-dark: #1a1a1a;        /* Negro piano */
+  --text-dim: #717171;         /* Gris sastre */
+  --border-color: #e5e5e5;     /* Bordes finos */
+  --alert-red: #a30000;        /* Rojo borgoña para errores/borrar */
+  --success-green: #2d5a27;    /* Verde inglés para ventas */
+}
+
+/* --- CONTENEDOR PRINCIPAL --- */
+.admin-container {
+  background-color: var(--bg-main) !important;
+  color: var(--text-dark);
+  min-height: 100vh;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* --- TARJETAS LUXURY --- */
+.glass {
+  background: var(--bg-card) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: 0px; /* Estilo minimalista cuadrado */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03) !important;
+}
+
+/* --- TABLAS DE DATOS --- */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  background: white;
+}
+
+.admin-table th {
+  color: var(--text-dark);
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 20px 15px;
+  border-bottom: 2px solid var(--text-dark);
+  font-weight: 800;
+  text-align: left;
+}
+
+.admin-table tr {
+  transition: all 0.2s ease;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.admin-table td {
+  padding: 15px;
+  font-size: 13px;
+}
+
+.admin-table tr:hover {
+  background: #fafafa !important;
+}
+
+/* --- INPUTS --- */
+.admin-input {
+  background: white !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-dark) !important;
+  padding: 12px;
+  border-radius: 0px;
+  transition: all 0.3s ease;
+  font-family: 'Inter', sans-serif;
+}
+
+.admin-input:focus {
+  border-color: var(--color-gold) !important;
+  outline: none;
+}
+
+/* --- BOTONES --- */
+.nav-btn {
+  background: var(--text-dark);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 0px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  text-transform: uppercase;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.nav-btn:hover {
+  background: var(--color-gold);
+}
+
+/* --- SWITCHER (MODO VACACIONES) --- */
+.gamer-switch {
+  position: relative;
+  display: inline-block;
+  width: 45px;
+  height: 22px;
+}
+
+.gamer-switch input { opacity: 0; width: 0; height: 0; }
+
+.gamer-slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: #ddd;
+  transition: .4s;
+  border-radius: 20px;
+}
+
+.gamer-slider:before {
+  position: absolute;
+  content: "";
+  height: 16px;
+  width: 16px;
+  left: 3px;
+  bottom: 3px;
+  background-color: white;
+  transition: .4s;
+  border-radius: 50%;
+}
+
+input:checked + .gamer-slider {
+  background-color: var(--alert-red);
+}
+
+input:checked + .gamer-slider:before {
+  transform: translateX(23px);
+}
+
+/* --- SCROLLBAR --- */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #eee; }
+::-webkit-scrollbar-thumb { background: #ccc; }
